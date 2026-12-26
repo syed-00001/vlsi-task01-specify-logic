@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,evidence/test_log.txt line 'VALIDATION T01' (input T08)
+T02,Missing or empty input,REJECTED: missing input_a,REJECTED: missing input_a,PASS,evidence/test_log.txt line 'VALIDATION T02' (input S01)
+T03,Constraint violation,REJECTED: input_a must be 0 or 1,REJECTED: input_a must be 0 or 1,PASS,evidence/test_log.txt line 'VALIDATION T03' (input S02)
